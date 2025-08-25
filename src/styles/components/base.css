@@ -1,0 +1,13 @@
+.layout-container {
+  @apply mx-5 md:mx-10;
+}
+.ellipsis {
+  @apply block overflow-hidden text-ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+@theme {
+  --color-main-blue: oklch(47.17% 0.138 256.71);
+}
